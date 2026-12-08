@@ -24,6 +24,30 @@
           "value": "这个猜想确定了该隐式生成函数的每个阶乘正规化系数的余数。等价地，这些系数模 $5$ 的余数序列与形式指数 $\\exp(x)$ 的对应序列相同。"
         }
       },
+      "review": {
+        "boundary_cases": "Index zero is included with coefficient one. The adjacent modulo-two conjecture starts at index four and applies a different modulus.",
+        "correspondence": {
+          "conclusion": "There is an integer coefficient sequence representing the normalized series at all natural indices and satisfying 5 ∣ a(n)−1 everywhere.",
+          "correspondence": "The two published translations preserve the equation, exponential coefficient convention, modulus, residue and zero-based range. Lean identifies the equation and coefficient formula definitionally with the pinned result.",
+          "definitions": "Exponentiation by five is applied to the formal derivative inside the substitution. The sequence uses factorial-normalized coefficients.",
+          "hypotheses": "The rational series satisfies A(0)=1 and A'(x)=A(x(A'(x))^5). The substituted argument has zero constant coefficient.",
+          "reviewer": "site-review--LuwYBpREf2XZqOJyJHKlacxAjOSyx-Layk96vj2dc0",
+          "scope": "The target covers the first COMMENTS conjecture including degree zero. The evenness and higher powers of two are separate source conjectures.",
+          "source_statement": "OEIS A232695 revision 22, first COMMENTS conjecture, literally a(n) == 1 (mod 5) for n>=0."
+        },
+        "dependencies": "Mathlib formal power series and the pinned TrureTuring contraction and residue theorems.",
+        "domains": "Rational formal power series, zero-based natural indices and integer exponential coefficients.",
+        "evidence": {
+          "audit_sha256": "4e44c1f7161b8261be7c17aba07c0827c121cabc2a1833ce00454db6268f0cbc",
+          "owner_pull_request": 1,
+          "proposal_sha256": "1b25f58957368bd44b096ea9328049201b04e22ff74aed7ff89f873581c6f6c9"
+        },
+        "nonvacuity": "An audited Lean construction establishes existence and uniqueness of the normalized rational formal series by coefficient contraction of the normalized primitive.",
+        "preparer": "site-publication-9c5d7369d06f19b251b2538bf7067cc89df71290",
+        "reviewer": "site-review--LuwYBpREf2XZqOJyJHKlacxAjOSyx-Layk96vj2dc0",
+        "source_sha256": "c252de5b79380d22df04f74e20de3bc517da5cafb5c4f159f5c07d677fa2d061",
+        "target_digest": "7916141af8bb0be70075772e7f981aca3fa433d3a82d44558a850ad7fb40235b"
+      },
       "source": {
         "authors": [
           "Paul D. Hanna"
@@ -34,7 +58,7 @@
         "revision": "9c5d7369d06f19b251b2538bf7067cc89df71290",
         "sha256": "c252de5b79380d22df04f74e20de3bc517da5cafb5c4f159f5c07d677fa2d061"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "7916141af8bb0be70075772e7f981aca3fa433d3a82d44558a850ad7fb40235b"
     }
   }

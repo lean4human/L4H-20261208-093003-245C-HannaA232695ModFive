@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At degree zero the substitution equation forces A'(0)=A(0)=1.",
+      "clause": "normalized-equation",
+      "conclusion": "The witness is the normalized series in A232695.",
+      "definitions": "PowerSeries.derivative is the formal derivative. PowerSeries.subst composes A with X times the fifth power of its derivative.",
+      "dependencies": "Mathlib formal power series and PowerSeriesNormalizedContraction.exists_unique_fixed at the pinned TrureTuring commit.",
+      "hypotheses": "The normalization is A(0)=1. The factor X gives zero constant coefficient in the inner series.",
+      "nonvacuity": "The reviewed Lean proof constructs the normalized series as a fixed point of the formal primitive and proves uniqueness.",
+      "quantifiers": "The target supplies a rational formal power series satisfying both equations. Existence and uniqueness also identify the series in the source.",
+      "scope_and_credit": "Paul D. Hanna gives this normalized equation in NAME of OEIS A232695 revision 22.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The offset is zero. With 0!=1 and A(0)=1 the integer coefficient a(0) is one.",
+      "clause": "exponential-coefficients",
+      "conclusion": "All exponential coefficients are integral and each integer is fixed by the injective cast.",
+      "definitions": "The exponential coefficient is the ordinary rational coefficient multiplied by n factorial and equated to the rational cast of an integer.",
+      "dependencies": "The audited Lean identity equates the frozen expression with IntegralEGFComposition.eCoeff.",
+      "hypotheses": "The power series satisfies the normalized source equation.",
+      "nonvacuity": "The pinned upstream result supplies the integer sequence for the constructed normalized series.",
+      "quantifiers": "A single integer sequence represents every exponential coefficient, including index zero.",
+      "scope_and_credit": "The E.g.f. convention and factorial normalization follow from NAME and the first EXAMPLE in Hanna's entry.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Index zero is included and a(0)=1. The source examples include a(3)=11 and a(4)=266.",
+      "clause": "all-indices-mod-five",
+      "conclusion": "Each coefficient leaves remainder one modulo five.",
+      "definitions": "Divisibility of a(n)−1 by five in the integers is congruence to one modulo five.",
+      "dependencies": "The first residue branch of HannaA232695Congruences.result at commit 319003fd4fb142c40fd66dcc33ac1295944461b1.",
+      "hypotheses": "The sequence represents the factorial-normalized coefficients of the normalized rational formal series.",
+      "nonvacuity": "The adapted proof produces the series and coefficient sequence and proves the unbounded congruence.",
+      "quantifiers": "Every natural index from zero is included.",
+      "scope_and_credit": "Hanna added this first COMMENTS conjecture in revision 2 on November 27, 2013. The same assertion appears in approved revision 22.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "1b25f58957368bd44b096ea9328049201b04e22ff74aed7ff89f873581c6f6c9",
+  "repository": "lean4human/L4H-20261208-093003-245C-HannaA232695ModFive",
+  "reviewer_operation": "site-review--LuwYBpREf2XZqOJyJHKlacxAjOSyx-Layk96vj2dc0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The first COMMENTS assertion in OEIS A232695 revision 22, together with NAME, the exponential expansion in EXAMPLE and OFFSET, supplies the exact equation, factorial convention, index range, modulus and residue. The revision 2 diff attributes the insertion of the conjecture to Paul D. Hanna on November 27, 2013. Both published languages preserve all these data. Independent compilation of the frozen Target.lean and the submitted Solution.lean checks existence and uniqueness of the normalized series and derives the full congruence by applying the fixed upstream declaration to that witness. The remaining COMMENTS congruences concern powers of two and have separate scope.",
+  "source_digest": "c252de5b79380d22df04f74e20de3bc517da5cafb5c4f159f5c07d677fa2d061",
+  "target_id": "proposition"
+}
