@@ -9,5 +9,33 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-093003-245C-HannaA232695ModFive",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $A(x)$ be the rational formal power series specified by\n$$A(0)=1,\\qquad A^{\\prime}(x)=A\\!\\left(x\\bigl(A^{\\prime}(x)\\bigr)^5\\right).$$\nFor its exponential generating function coefficients $a(n)=n!\\,[x^n]A(x)$, prove that each $a(n)$ is an integer and that\n$$a(n)\\equiv 1\\pmod{5}\\qquad\\text{for every }n\\ge 0.$$",
+          "title": "Hanna’s modulo 5 conjecture for OEIS A232695",
+          "value": "The conjecture specifies the residue of every factorial-normalized coefficient of the implicit generating function. Equivalently, its sequence of residues modulo $5$ is that of the formal exponential $\\exp(x)$."
+        },
+        "zh": {
+          "statement": "令 $A(x)$ 为由下式确定的有理形式幂级数\n$$A(0)=1,\\qquad A^{\\prime}(x)=A\\!\\left(x\\bigl(A^{\\prime}(x)\\bigr)^5\\right).$$\n其指数生成函数的系数为 $a(n)=n!\\,[x^n]A(x)$。证明每个 $a(n)$ 都是整数，且\n$$a(n)\\equiv 1\\pmod{5}\\qquad\\text{对所有 }n\\ge 0.$$",
+          "title": "Hanna 的 OEIS A232695 模 5 同余猜想",
+          "value": "这个猜想确定了该隐式生成函数的每个阶乘正规化系数的余数。等价地，这些系数模 $5$ 的余数序列与形式指数 $\\exp(x)$ 的对应序列相同。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Paul D. Hanna"
+        ],
+        "locator": "OEIS A232695, first conjecture in COMMENTS (%C), “a(n) == 1 (mod 5) for n>=0.” The Name (%N) gives the normalized equation and the Offset (%O) starts at zero.",
+        "path": "README.md",
+        "prior_credit": "Paul D. Hanna posed the conjecture in OEIS A232695. At commit 319003fd4fb142c40fd66dcc33ac1295944461b1, TrureTuring’s HannaA232695Congruences.result proves integrality and the modulo 5 congruence for every normalized solution.",
+        "revision": "9c5d7369d06f19b251b2538bf7067cc89df71290",
+        "sha256": "c252de5b79380d22df04f74e20de3bc517da5cafb5c4f159f5c07d677fa2d061"
+      },
+      "state": "preparing",
+      "target_digest": "7916141af8bb0be70075772e7f981aca3fa433d3a82d44558a850ad7fb40235b"
+    }
+  }
 }
